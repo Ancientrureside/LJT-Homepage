@@ -45,3 +45,19 @@ Publications
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023)  
    Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He  
    *NeurIPS 2023*.
+
+Skills
+======
+- Natural Language Processing
+- Machine Learning
+
+Awards
+======
+- Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
+
+Contact
+======
+- Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
+- GitHub: [https://github.com/Vicent0205](https://github.com/Vicent0205)
+- Google Scholar: [https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+- X (Twitter): [@junteng88716710](https://x.com/junteng88716710)
